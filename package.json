@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "description": "Test repo for GUIDE-3064: Config Error Run Status",
   "dependencies": {
-    "lodash": "4.17.20"
+    "lodash": "^4.18.1"
   }
 }
