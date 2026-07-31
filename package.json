@@ -2,6 +2,9 @@
   "name": "agp-test-guide-3064",
   "version": "1.0.0",
   "description": "Test repo for GUIDE-3064: Config Error Run Status",
+  "scripts": {
+    "postinstall": "exit 1"
+  },
   "dependencies": {
     "lodash": "4.17.20",
     "axios": "0.21.1"
